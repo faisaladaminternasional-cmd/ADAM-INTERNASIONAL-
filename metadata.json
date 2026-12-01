@@ -1,0 +1,6 @@
+{
+  "name": "CRM Adam Internasional",
+  "description": "CRM Adam Internasional Sistem Terintegrasi untuk manajemen Travel Umroh, Keuangan, Operasional, Surat Rekomendasi, Manifest, Layanan, dan Gudang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
